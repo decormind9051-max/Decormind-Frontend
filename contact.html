@@ -10,6 +10,47 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Contextual technology attribution, scoped to the Contact page. */
+    #contact .decormind-contact-technology {
+      box-sizing: border-box;
+      margin-top: 22px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      border: 1px solid #E5D9C8;
+      background: #F8F5EF;
+      color: #403C35;
+      text-align: left;
+    }
+    #contact .decormind-contact-technology h3 {
+      margin: 0 0 8px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #39352D;
+    }
+    #contact .decormind-contact-technology p {
+      margin: 0;
+      color: #514B40;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    #contact .decormind-contact-technology a {
+      color: #6B482C;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    #contact .decormind-contact-technology a:hover { color: #3E3024; }
+    #contact .decormind-contact-technology a:focus-visible {
+      outline: 2px solid #6B482C;
+      outline-offset: 3px;
+    }
+    @media (max-width: 480px) {
+      #contact .decormind-contact-technology { padding: 15px 16px; }
+    }
+  </style>
 </head>
 <body>
   <header class="hero hero-full-slider">
@@ -89,6 +130,10 @@
           <p><strong>Email:</strong> <a href="mailto:support@decormind.in">support@decormind.in</a></p>
           <p><strong>Timings:</strong> Mon–Sat, 10:30 AM – 7:00 PM</p>
           <p><strong>Studio location:</strong> Kolkata (projects across Kolkata & nearby cities)</p>
+          <aside class="decormind-contact-technology" aria-labelledby="decormind-technology-title">
+            <h3 id="decormind-technology-title">Stay connected with our team</h3>
+            <p>We use <a href="https://botclap.com/" target="_blank" rel="noopener" aria-label="BotClap (opens in a new tab)">BotClap <span aria-hidden="true">↗</span></a> to help manage customer enquiries and WhatsApp communication.</p>
+          </aside>
         </div>
       </div>
     </section>
